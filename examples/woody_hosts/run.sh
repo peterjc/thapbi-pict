@@ -54,7 +54,7 @@ for A in 2 10 20 30 40 50 60 70 80 90 100; do
         expected/DNA15MIX.known.tsv \
         expected/DNA10MIX_undiluted.known.tsv \
         -a $A | grep OVERALL | sed "s/OVERALL/A=$A/g" \
-        >> summary/mocks_a2.assess-vs-abundance.tsv
+            >> summary/mocks_a2.assess-vs-abundance.tsv
 done
 cut -f 1-5,9,11 summary/mocks_a2.assess-vs-abundance.tsv
 
